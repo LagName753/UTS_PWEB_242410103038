@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap');
+
+:root {
+    --warna-merah-madura: #A90000;
+    --warna-merah-madura-hover: #8A0000;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.heading-font {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.logo-font {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.bg-merah-madura {
+    background-color: var(--warna-merah-madura) !important;
+}
+
+.btn-merah-madura {
+    background-color: var(--warna-merah-madura);
+    border-color: var(--warna-merah-madura);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.btn-merah-madura:hover {
+    background-color: var(--warna-merah-madura-hover);
+    border-color: var(--warna-merah-madura-hover);
+    color: #ffffff;
+}
+
+.card-header {
+    border-top-left-radius: 0.75rem !important;
+    border-top-right-radius: 0.75rem !important;
+    border-bottom: 0;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Animasi halus */
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02); /* Angkat sedikit & perbesar */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* Bayangan lebih tebal */
+}
