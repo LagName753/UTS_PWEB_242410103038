@@ -1,10 +1,7 @@
 @extends('layouts.app')
-
 @section('title', 'Penyimpanan Barang')
-
 @section('content')
 <div class="container">
-    
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h1 class="heading-font mb-0">@yield('title')</h1>
         <button class="btn btn-merah-madura" disabled>
@@ -24,8 +21,6 @@
                     <label for="kategori" class="form-label">Filter Kategori</label>
                     <select id="kategori" class="form-select" disabled>
                         <option selected>Semua Kategori</option>
-                        <option>Makanan</option>
-                        <option>Sembako</option>
                     </select>
                 </div>
             </div>
@@ -33,7 +28,6 @@
     </x-widget>
 
     <hr class="my-4">
-
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         
         @foreach ($listBarang as $barang)

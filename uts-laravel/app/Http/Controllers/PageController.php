@@ -13,11 +13,11 @@ class PageController extends BaseController
     public function Dashboard(Request $request)
     {
         $username = $request->query('username', 'Guest'); 
-        $dataBarang = $this->getDataBarang();
+        $dataBarang = $this->dataBarang();
         
         return view('dashboard', [
             'username' => $username,
-            'totalBarang' => count($dataBarang)
+            // 'totalBarang' => count($dataBarang)
         ]);
     }
 
@@ -29,7 +29,7 @@ class PageController extends BaseController
 
     public function Inventory()
     {
-        return view('inventory', ['listBarang' => $this->getDataBarang()]);
+        return view('inventory', ['listBarang' => $this->dataBarang()]);
     }
 
     public function handleLogin(Request $request)
@@ -38,11 +38,11 @@ class PageController extends BaseController
         return redirect()->route('dashboard', ['username' => $username]);
     }
 
-    private function getDataBarang()
+    private function dataBarang()
     {
         return [
             ['id' => 'B001', 'nama' => 'Indomie Goreng', 'stok' => 68],
-            ['id' => 'B002', 'nama' => 'Beras Sania 5kg', 'stok' => 25],
+            ['id' => 'B002', 'nama' => 'Beras Sania 5l', 'stok' => 25],
             ['id' => 'B003', 'nama' => 'Gudang Garam Filter', 'stok' => 24],
             ['id' => 'B004', 'nama' => 'Paramex', 'stok' => 13]
         ];

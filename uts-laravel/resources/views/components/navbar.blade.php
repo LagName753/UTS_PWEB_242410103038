@@ -3,7 +3,7 @@
         
         <a class="navbar-brand logo-font" 
            href="{{ route('dashboard', ['username' => request()->query('username', 'Guest')]) }}">
-            🛒 Inventaris Toko Madura
+            Inventaris Toko Madura
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -23,11 +23,10 @@
                     <a class="nav-link {{ Request::is('profile') ? 'active' : '' }}" 
                        href="{{ route('profile', ['username' => request()->query('username', 'Guest')]) }}">Profile</a>
                 </li>
-
                 <li class="nav-item">
                     <a class="nav-link" 
                        href="{{ route('login') }}" 
-                       onclick="return confirm('Apakah Anda yakin ingin logout?');">
+                       onclick="return confirm('Log Out?');">
                         Logout
                     </a>
                 </li>
